@@ -1,6 +1,6 @@
 ## Hi! I’m @Lorenzo-Castellini-Coutin 
 ## 📌 About Me!
-- I am a computer engineering student at the University of Puerto Rico-Mayaguez. Currently, I am working as a backend developer & project manager for the ROCS Carpool research group at UPRM. Have experience working on full-stack, scripting, backend, and frontend projects, as well as database systems, APIs, cloud technologies, among others.
+- Computer engineering student at UPRM with experience in Python, C, C++, and MATLAB developing full-stack, backend, frontend, and automation systems. Experienced with databases (MySQL & PostgreSQL), REST APIs, cloud technologies (AWS & Azure), CI/CD pipelines (Jenkins & GitHub Actions) as well as microservices, software testing, software design, and agile methodologies. Industry experience in Pratt & Whitney and Collins Aerospace as a software engineer intern as well as research experience in ROCS Carpooling (UPRM) as a project manager and backend developer.
 - Currently looking for internship, co-op, and/or research opportunities in order to further expand my knowledge and use my current skills to create an impact.
 - In this GitHub profile, you will find a collection of repos containing my personal projects, projects as part of assignments, among other cool stuff.
 
