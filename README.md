@@ -1,5 +1,5 @@
 ## Hi! I’m @Lorenzo-Castellini-Coutin 
-<a href="(https://lorenzo-castellini-coutin.github.io/Portfolio/)" target="_blank" rel="noopener noreferrer">
+<a href="https://lorenzo-castellini-coutin.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 
