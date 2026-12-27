@@ -1,8 +1,12 @@
 ## Hi! I’m @Lorenzo-Castellini-Coutin 
+<a href="(https://lorenzo-castellini-coutin.github.io/Portfolio/)" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+
 ## 📌 About Me!
 - Computer engineering student at UPRM (graduating December 2028) with experience in Python, C, C++, Java, Assembly, and MATLAB developing full-stack, backend, frontend, automation systems, and low-level code. Experienced with databases (MySQL & PostgreSQL), REST APIs, cloud technologies (AWS & Azure), CI/CD pipelines (Jenkins & GitHub Actions) as well as microservices, software testing, software design, and agile methodologies. Industry experience in Pratt & Whitney and Collins Aerospace as a software engineer intern as well as research experience in ROCS Carpooling (UPRM) as a project manager, software lead, and backend developer.
-- Currently looking for internship, Co-Op, and/or research opportunities in order to further expand my knowledge and use my current skills to create an impact.
-- In this GitHub profile, you will find a collection of repos containing my personal projects, projects as part of assignments, among other cool stuff.
+- Currently, I am interested in learning more about AI/ML particularly computer vision and deep learning, infrastructure and DevSecOps to improve workflows, and software engineering as a whole that be in new technologies, systems design, etc.
+- Seeking internship, Co-Op, and/or research opportunities in order to further expand my knowledge and use my current skills to create an impact.
 
 ## 🛠️ Tech Stack
 
