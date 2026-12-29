@@ -1,7 +1,9 @@
 ## Hi! I’m @Lorenzo-Castellini-Coutin 
-<a href="https://lorenzo-castellini-coutin.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
+<div align="center">
+  <a href="https://lorenzo-castellini-coutin.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:lorenzo.castellini@upr.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lorenzo-castellini-coutin/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</div>
 
 ## 📌 About Me!
 - Computer engineering student at UPRM (graduating December 2028) with experience in Python, C, C++, Java, Assembly, and MATLAB developing full-stack, backend, frontend, automation systems, and low-level code. Experienced with databases (MySQL & PostgreSQL), REST APIs, cloud technologies (AWS & Azure), CI/CD pipelines (Jenkins & GitHub Actions) as well as microservices, software testing, software design, and agile methodologies. Industry experience in Pratt & Whitney and Collins Aerospace as a software engineer intern as well as research experience in ROCS Carpooling (UPRM) as a project manager, software lead, and backend developer.
